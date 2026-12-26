@@ -53,7 +53,7 @@ Run them in this order, from the `EDA` folder, with the `.venv` kernel.
 ## Repository layout
 
 ```
-EDA/              notebooks
+notebooks/        notebooks
 data/             survey files (not versioned)
 results/          saved simulation results
 requirements.txt

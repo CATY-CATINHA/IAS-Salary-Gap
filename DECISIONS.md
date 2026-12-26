@@ -388,3 +388,14 @@ Analysis 1 may at most **motivate** the choice of variables or scenarios in anal
 - With mean imputation at 50%, the adjusted error is larger under MAR (-4.07) than under MNAR (-3.27): the "more so under MNAR" part of the hypothesis is not supported.
 - Stronger mechanisms and larger k increase the adjusted error (KNN with gender).
 - Sensitivity (1,000,000 USD, 30% missing, 10 seeds): gender in the imputer still reduces the error and MAR and MNAR still shrink the gap; adjusted-gap errors are smaller under MAR and MNAR, so magnitudes depend on the upper limit.
+
+
+### 26/12/2026
+
+- Reviewed the four notebooks and added figure saving (PDF, `figures/<notebook>/`).
+- Notebook 01 figures for the report: `missing_by_country`, `salary_distribution`, `salary_us_limits`.
+- Gender: Woman / Man only for single answers; "No answer" (empty or "Prefer not to say"); "Other or multiple".
+- In 2022, full-time counts even when combined with other employment statuses.
+- Countries ranked by the yearly minimum of women with a salary, 2018–2022: US 486, UK 109, Germany 86, India 85, Canada 68 (next: France, 43).
+- Median used instead of mean, because of implausible extreme values.
+- Report: drafted abstract, introduction and data section; to be shortened to fit the page limit.
